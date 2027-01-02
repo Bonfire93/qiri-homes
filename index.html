@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#ffffff">
+<title>清和日本房产｜在日安家置业，从清和开始</title>
+<meta name="description" content="在日安家置业，从清和开始。东京和周边三县的 315 套在售房源，可按车站、步行时间和预算筛选，附人民币参考价。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="清和日本房产｜在日安家置业，从清和开始">
+<meta property="og:description" content="在日安家置业，从清和开始。东京和周边三县的 315 套在售房源，可按车站、步行时间和预算筛选，附人民币参考价。">
+<meta property="og:image" content="https://bonfire93.github.io/qiri-homes/img/379_f2b84d2f.jpg">
+<script>window.__SITE__={"static": true, "badge": "预览版", "wechatId": "", "includeDemo": false, "sharePages": true, "nextUpdate": "", "featured": [145, 33, 37, 143, 185, 60, 67], "operator": {"company": "", "license": "", "office": "", "phone": "", "association": "", "dealType": ""}};</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='20' r='7' fill='%235F984E'/%3E%3Cpath d='M3 15 16 4l13 11' fill='none' stroke='%235F984E' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css?v=6e25520c">
+</head>
+<body>
+<a class="skip" href="#results" id="skip">跳到房源列表</a>
+<header class="top">
+  <nav class="nav" aria-label="页面导航">
+    <a href="#list" data-entry="售">买房</a>
+    <a href="#rent" data-entry="租">租房</a>
+    <a href="#owner">出租出售</a>
+    <a href="#loan">住宅ローン</a>
+    <a href="#guide" data-go="guide">购房流程</a>
+  </nav>
+  <button type="button" class="mine" id="mine" aria-label="打开选房单" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12v17l-6-4.5-6 4.5z"/></svg><span>选房单</span><b id="mine-count"></b></button>
+</header>
+
+<main id="main">
+  <section class="hero front">
+    <div class="hero-photo" id="hero"></div>
+    <div class="hero-copy">
+      <h1><span>在日安家置业<i class="offscreen">，</i></span><span>从清和开始</span></h1>
+    </div>
+  </section>
+  <form class="home-search front" id="home-search" role="search" aria-label="搜索房源">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+    <input id="hq" type="search" enterkeyhint="search" autocomplete="off" aria-label="搜索区域、车站或沿线" placeholder="搜索车站、线路或区域">
+    <button type="submit" class="primary">搜索</button>
+  </form>
+  <nav class="entries front" aria-label="主要服务">
+    <a class="big buy" href="#list" data-entry="售">
+      <b>买房</b>
+      <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="7" cy="17" r="4.5"/><path d="M10.2 13.8 21 3M18 6l3 3M15 9l2 2"/></svg>
+    </a>
+    <a class="big rent" href="#rent" data-entry="租">
+      <b>租房</b>
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 11 12 3l10 8M5 9v12h14V9M10 21v-7h4v7"/></svg>
+    </a>
+    <a href="#owner">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h9l9 9-8 8L3 11Z"/><circle cx="8" cy="9" r="1.5"/></svg>
+      <b>出租出售</b>
+    </a>
+    <a href="#loan">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 7h8M8 12h.1M12 12h.1M16 12h.1M8 17h.1M12 17h.1M16 17h.1"/></svg>
+      <b>住宅ローン</b>
+    </a>
+  </nav>
+  <section class="featured front" id="featured" aria-labelledby="featured-title" hidden>
+    <div class="featured-head">
+      <h2 id="featured-title">清和精选</h2>
+      <button type="button" data-all>全部房源<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+    </div>
+    <div class="featured-grid" id="featured-grid"></div>
+    <button type="button" class="more-all" id="more-all" data-all></button>
+  </section>
+  <form class="finder" id="finder" role="search" aria-label="筛选房源">
+    <div class="finder-top">
+      <button type="button" class="home-back" id="home-back" aria-label="返回首页"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 5-7 7 7 7"/></svg></button>
+      <div class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+        <input id="q" type="search" enterkeyhint="search" autocomplete="off" aria-label="搜索区域、车站、沿线或编号" placeholder="车站、线路或区域，中日文都可以">
+      </div>
+      <button type="button" class="finder-mine" id="finder-mine" aria-label="打开选房单" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12v17l-6-4.5-6 4.5z"/></svg><b></b></button>
+    </div>
+    <div class="kinds" id="kinds" role="group" aria-label="租售类型" hidden></div>
+    <div class="suggest" id="suggest" hidden></div>
+    <div class="chips" id="chips" role="group" aria-label="筛选条件"></div>
+  </form>
+  <section class="results" id="results" aria-label="房源列表">
+    <button class="back" id="picked-back" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 5-7 7 7 7"/></svg>返回</button>
+    <div class="bar">
+      <h2 id="count" tabindex="-1" aria-live="polite">正在载入房源</h2>
+      <button type="button" class="text" id="reset" hidden>清除</button>
+      <select id="sort" aria-label="排序"></select>
+    </div>
+    <div class="picked" id="picked" hidden>
+      <p id="picked-note"></p>
+      <div>
+        <button type="button" class="primary" data-transfer="list">分享选房单</button>
+        <button type="button" data-transfer="ask-list">一起咨询</button>
+        <button type="button" class="text" data-all>全部房源</button>
+      </div>
+    </div>
+    <div class="featured-grid" id="grid"></div>
+    <nav class="pager" id="pager" aria-label="分页" hidden>
+      <button type="button" id="prev">上一页</button>
+      <select id="page" aria-label="跳到某一页"></select>
+      <button type="button" id="next">下一页</button>
+    </nav>
+  </section>
+  <section class="areas front" id="areas" aria-labelledby="areas-title" hidden>
+    <div class="head"><h2 id="areas-title">按区域找</h2><p id="areas-note"></p></div>
+    <div class="areas-box" id="areas-box"></div>
+  </section>
+  <section class="guide front" id="guide" aria-labelledby="guide-title">
+    <div class="head"><h2 id="guide-title">购房流程</h2><p>从选房到拿钥匙，一共六步</p></div>
+    <ol>
+      <li><h3>选房咨询</h3><p>把选房单发过来，先确认是否还在售、每月费用和能看房的时间。</p></li>
+      <li><h3>现场看房</h3><p>看采光、噪音、公共区域和管理状况。需要贷款的，这时先做事前审查。</p></li>
+      <li><h3>购买申请</h3><p>书面写明价格和条件，日文叫「買付証明書」。卖方同意后准备签约。</p></li>
+      <li><h3>说明与签约</h3><p>由宅地建物取引士说明重要事项，确认无误后签约并支付定金。</p></li>
+      <li><h3>贷款正式审查</h3><p>贷款购买的，签约后办理正式审查。全款购买可以跳过。</p></li>
+      <li><h3>结算交房</h3><p>付清余款，办理所有权登记，领取钥匙。</p></li>
+    </ol>
+  </section>
+
+  <section class="costs front" id="costs" aria-labelledby="costs-title">
+    <div class="head"><h2 id="costs-title">房价以外的费用</h2><p>金额因房源和贷款而不同，签约前请索取书面明细</p></div>
+    <div class="costs-box">
+      <div><h3>购房时</h3><ul><li>中介服务费</li><li>合同印花税</li><li>登记费用</li><li>贷款手续费与保证费</li><li>火灾与地震保险</li></ul></div>
+      <div><h3>交房后一次</h3><ul><li>不动产取得税</li></ul></div>
+      <div><h3>持有期间</h3><ul><li>管理费（每月）</li><li>修缮基金（每月）</li><li>固定资产税与城市规划税（每年）</li></ul></div>
+    </div>
+  </section>
+  <noscript><p class="state">浏览房源需要启用 JavaScript。</p></noscript>
+</main>
+
+<footer class="foot"><div>
+  <b class="foot-name">清和日本房产</b>
+  <p>在日安家置业，从清和开始</p>
+  <p>人民币价格按 100 日元约 4.7 元估算，仅供参考，以合同和当日汇率为准。房源状态可能变化，看房前请先咨询确认。</p>
+  <p>部分车站数据来自 <a href="https://express.heartrails.com/" target="_blank" rel="noopener">HeartRails Express</a>。</p>
+  <p id="operator" hidden></p>
+  <p id="badge"></p>
+</div></footer>
+<p class="toast" id="page-toast" role="status"></p>
+
+<dialog class="detail" id="detail" tabindex="-1" aria-labelledby="detail-title">
+  <div class="detail-top">
+    <button type="button" class="back" id="close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 5-7 7 7 7"/></svg>返回</button>
+    <span id="detail-no"></span>
+  </div>
+  <div id="body"></div>
+</dialog>
+<dialog class="options" id="options" aria-labelledby="options-title">
+  <div class="options-head"><h2 id="options-title"></h2><button type="button" id="options-close" aria-label="关闭"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+  <div class="options-body" id="options-body"></div>
+  <div class="options-picked" id="options-picked" aria-label="已选" hidden></div>
+  <div class="options-foot"><button type="button" id="options-clear">不限</button><button type="button" class="go" id="options-done"></button></div>
+</dialog>
+<dialog class="options transfer" id="transfer" aria-labelledby="transfer-title">
+  <div class="options-head">
+    <h2 id="transfer-title"></h2>
+    <button type="button" id="transfer-close" aria-label="关闭"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+  </div>
+  <div class="options-body">
+    <div id="transfer-summary"></div>
+    <textarea id="transfer-text" rows="4" readonly aria-label="待复制的内容"></textarea>
+    <div class="wechat" id="transfer-wechat" hidden><span>微信号<b></b></span><button type="button" data-copy="wechat">复制微信号</button></div>
+    <p id="transfer-tip" data-note role="status"></p>
+    <div class="transfer-actions">
+      <button type="button" class="primary" id="transfer-copy" data-copy="transfer"></button>
+      <button type="button" id="transfer-native">系统分享</button>
+    </div>
+  </div>
+</dialog>
+<link rel="modulepreload" href="js/8b0ed45e/core/card.js">
+<link rel="modulepreload" href="js/8b0ed45e/core/config.js">
+<link rel="modulepreload" href="js/8b0ed45e/core/dom.js">
+<link rel="modulepreload" href="js/8b0ed45e/core/filters.js">
+<link rel="modulepreload" href="js/8b0ed45e/core/format.js">
+<link rel="modulepreload" href="js/8b0ed45e/core/forms.js">
+<link rel="modulepreload" href="js/8b0ed45e/core/hub.js">
+<link rel="modulepreload" href="js/8b0ed45e/core/inquiry.js">
+<link rel="modulepreload" href="js/8b0ed45e/core/listings.js">
+<link rel="modulepreload" href="js/8b0ed45e/core/panel.js">
+<link rel="modulepreload" href="js/8b0ed45e/core/places.js">
+<link rel="modulepreload" href="js/8b0ed45e/core/rules.js">
+<link rel="modulepreload" href="js/8b0ed45e/core/text.js">
+<link rel="modulepreload" href="js/8b0ed45e/data/place-names.js">
+<link rel="modulepreload" href="js/8b0ed45e/data/rail.js">
+<link rel="modulepreload" href="js/8b0ed45e/features/search/labels.js">
+<link rel="modulepreload" href="js/8b0ed45e/features/search/results.js">
+<link rel="modulepreload" href="js/8b0ed45e/features/search/sheet.js">
+<link rel="modulepreload" href="js/8b0ed45e/features/search/suggest.js">
+<script type="module" src="js/8b0ed45e/features/home/index.js"></script>
+<script type="module" src="js/8b0ed45e/features/search/index.js"></script>
+<script type="module" src="js/8b0ed45e/features/rent-request/index.js"></script>
+<script type="module" src="js/8b0ed45e/features/owner/index.js"></script>
+<script type="module" src="js/8b0ed45e/features/loan/index.js"></script>
+<script type="module" src="js/8b0ed45e/features/detail/index.js"></script>
+<script type="module" src="js/8b0ed45e/features/saved/index.js"></script>
+<script type="module" src="js/8b0ed45e/features/share/index.js"></script>
+<script type="module" src="js/8b0ed45e/features/areas/index.js"></script>
+<script type="module" src="js/8b0ed45e/features/guide/index.js"></script>
+<script type="module" src="js/8b0ed45e/core/app.js"></script>
+</body>
+</html>
